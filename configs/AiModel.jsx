@@ -82,15 +82,11 @@ function isRateLimitError(status, body) {
 // --- Model Lists -----------------------------------------------------
 
 const FAST_MODELS = [
-  "stepfun/step-3.5-flash:free",             // User requested
-  "deepseek/deepseek-r1-0528:free",          // User requested
-  "arcee-ai/trinity-large-preview:free",     // User requested
+  "openrouter/free",
 ];
 
 const CODE_MODELS = [
-  "arcee-ai/trinity-large-preview:free",     // User requested
-  "stepfun/step-3.5-flash:free",             // User requested
-  "deepseek/deepseek-r1-0528:free",          // User requested
+  "openrouter/free",
 ];
 
 // --- Model Health Tracking -------------------------------------------

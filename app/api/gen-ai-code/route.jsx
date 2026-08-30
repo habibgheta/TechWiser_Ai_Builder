@@ -107,6 +107,9 @@ async function generateFiles(plan, userRequest, messages, sendUpdate, reqFiles =
   for (let i = 0; i < totalFiles; i++) {
     const { path, description } = plan.files[i];
 
+    let fileContent = null;
+    let lastError = null;
+
     sendUpdate({
       phase: 'generating',
       status: `Generating ${path} (${i + 1}/${totalFiles})...`,
